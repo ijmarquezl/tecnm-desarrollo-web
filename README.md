@@ -3,6 +3,12 @@
 Repositorio oficial y entorno de laboratorio interactivo del curso de **Desarrollo de Aplicaciones Web** del Tecnológico Nacional de México / Instituto Tecnológico de Cancún.
 
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+<<<<<<< HEAD
+**Tecnológico Nacional de México — Campus Cancún**
+Alumno: Orlando Tec Cia
+Matricula: 23531101
+Carrera: Ingenieria en sistemas computacionales
+=======
 **Sitio del curso:** [ijmarquezl.github.io/tecnm-desarrollo-web](https://ijmarquezl.github.io/tecnm-desarrollo-web/)
 
 ---
@@ -166,3 +172,4 @@ python3 generar_curso.py --solo 2
 
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
 **Tecnológico Nacional de México — Campus Cancún**
+>>>>>>> upstream/main
